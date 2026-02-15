@@ -1,0 +1,9 @@
+{
+    "generationMode": "requirements-first"
+    "mcpServers": {
+    "local-mcp": {
+        "command": "python",
+        "args": ["server.py"]
+        }
+    }
+}
